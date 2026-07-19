@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Web Developer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">A.Salam Shaikh</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="dark-mode-btn" class="theme-btn">🌙</button>
+        </nav>
+        
+        <section class="hero">
+            <img src="https://via.placeholder.com/150" alt="A.Salam Profile Picture" class="profile-img">
+            <h2>A.Salam</h2>
+            <p>I'm a passionate web developer learning HTML, CSS, and JavaScript. I love building interactive websites and solving problems through code.</p>
+            <button id="fetch-btn" class="cta-btn">Get Random Quote</button>
+        </section>
+    </header>
+
+    <main>
+        <section id="about">
+            <h3>About Me</h3>
+            <p>Hello! I'm A.salam, a student developer based in Toronto. I started my coding journey just a few weeks ago and I'm already excited about the possibilities. I'm currently learning web development through iCodeGuru's bootcamp, and I'm focused on mastering the fundamentals of HTML, CSS, and JavaScript. In my free time, I enjoy exploring new frameworks and contributing to open-source projects.</p>
+        </section>
+
+        <section id="skills">
+            <h3>My Skills</h3>
+            <div class="skills-container">
+                <div class="skill-card">
+                    <h4>HTML</h4>
+                    <p>Building semantic and accessible web pages with proper structure.</p>
+                </div>
+                <div class="skill-card">
+                    <h4>CSS</h4>
+                    <p>Creating beautiful layouts with Flexbox, Grid, and responsive design.</p>
+                </div>
+                <div class="skill-card">
+                    <h4>JavaScript</h4>
+                    <p>Adding interactivity and handling DOM events for dynamic user experiences.</p>
+                </div>
+                <div class="skill-card">
+                    <h4>Git & GitHub</h4>
+                    <p>Version control and collaborating on projects using Git and GitHub.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h3>My Projects</h3>
+            <div class="projects-container">
+                <div class="project-card">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>A responsive portfolio website showcasing my skills and projects. Built with HTML, CSS, and JavaScript. Features include dark mode toggle, API integration, and mobile-friendly design.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Weather App</h3>
+                    <p>A simple weather application that fetches real-time data from a weather API. Users can search for any city and see current temperature, humidity, and weather conditions.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="api-data">
+            <h3>Random Quote</h3>
+            <p id="quote-display">Click the button above to load a random quote!</p>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <p>&copy; 2026 Alex Chen. All rights reserved.</p>
+        <p>Email: <a href="mailto:alex.chen@email.com">hassanshykh64@gmail.com</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
